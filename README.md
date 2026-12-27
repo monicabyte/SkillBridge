@@ -126,3 +126,42 @@ GitHub: [monicabyte](https://github.com/monicabyte)
 ---
 
 *SkillBridge | Career Guidance and Skill Development Platform*
+
+
+## Application Screenshots
+
+### Login Page
+![Login Page](screenshots/login-page.png)
+
+### Registration Page
+![Registration Page](screens/register-page.png)
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Career Guidance
+![Career Guidance](screenshots/career-guidance.png)
+
+![Career Guidance Details](screenshots/career-guidance-1.png)
+
+### Skill Development
+![Skill Development](screenshots/skill-development.png)
+
+### Available Skills
+![Available Skills 1](screenshots/available-skills-1.png)
+
+![Available Skills 2](screenshots/available-skills-2.png)
+
+![Available Skills 3](screenshots/available-skills-3.png)
+
+![Available Skills 4](screenshots/available-skills-4.png)
+
+### Learning Roadmap
+![Learning Roadmap](screenshots/learning-roadmap.png)
+
+### Assessment History
+![Assessment History](screenshots/assessment-history.png)
+
+### Dashboard Overview
+![Dashboard Overview](screenshots/dashboard-1.png)
+
