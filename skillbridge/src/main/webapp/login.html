@@ -1,0 +1,275 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login | SkillBridge</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    background: radial-gradient(circle at top left, #292116 0%, transparent 35%), #0B0B0D;
+    color: #F5F1E8;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 420px;
+    padding: 45px 38px;
+    background: #171719;
+    border: 1px solid #51432F;
+    border-radius: 18px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+}
+
+.brand {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.brand h1 {
+    color: #D4AF75;
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.brand span {
+    color: #F5F1E8;
+}
+
+.brand-line {
+    width: 45px;
+    height: 3px;
+    background: #D4AF75;
+    margin: 15px auto;
+    border-radius: 5px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #A7A29A;
+    font-size: 13px;
+    margin-bottom: 32px;
+    line-height: 1.6;
+}
+
+label {
+    display: block;
+    margin-bottom: 9px;
+    color: #E8CCA0;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+input {
+    width: 100%;
+    padding: 14px 15px;
+    margin-bottom: 23px;
+    border: 1px solid #34302A;
+    border-radius: 9px;
+    background: #0B0B0D;
+    color: #F5F1E8;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input::placeholder {
+    color: #77716A;
+}
+
+input:focus {
+    border-color: #D4AF75;
+    box-shadow: 0 0 0 3px rgba(212,175,117,0.10);
+}
+
+.password-field {
+    position: relative;
+    margin-bottom: 23px;
+}
+
+.password-field input {
+    margin-bottom: 0;
+    padding-right: 50px;
+}
+
+.password-toggle {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: auto;
+    padding: 5px;
+    margin: 0;
+    background: transparent;
+    color: #D4AF75;
+    border: none;
+    cursor: pointer;
+    font-size: 19px;
+    line-height: 1;
+}
+
+.password-toggle:hover {
+    transform: translateY(-50%);
+    box-shadow: none;
+    color: #E8CCA0;
+}
+
+button[type="submit"] {
+    width: 100%;
+    padding: 14px;
+    margin-top: 5px;
+    background: linear-gradient(135deg, #E8CCA0, #A98550);
+    color: #0B0B0D;
+    border: none;
+    border-radius: 9px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button[type="submit"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 22px rgba(212,175,117,0.2);
+}
+
+.register-link {
+    text-align: center;
+    margin-top: 27px;
+    color: #A7A29A;
+    font-size: 13px;
+}
+
+a {
+    color: #D4AF75;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a:hover {
+    color: #E8CCA0;
+    text-decoration: underline;
+}
+
+.footer {
+    text-align: center;
+    margin-top: 30px;
+    color: #77716A;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+@media (max-width: 480px) {
+    .login-container {
+        padding: 35px 25px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="login-container">
+
+    <div class="brand">
+        <h1>Skill<span>Bridge</span></h1>
+        <div class="brand-line"></div>
+    </div>
+
+    <h2>Welcome Back</h2>
+
+    <p class="subtitle">
+        Sign in to continue your learning journey.
+    </p>
+
+    <form action="login" method="post">
+
+        <label for="email">Email Address</label>
+        <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Enter your email"
+            required
+        >
+
+        <label for="password">Password</label>
+
+        <div class="password-field">
+            <input
+                type="password"
+                id="password"
+                name="password"
+                placeholder="Enter your password"
+                required
+            >
+
+            <button
+                type="button"
+                class="password-toggle"
+                id="togglePassword"
+                aria-label="Show password"
+                title="Show password"
+            >👁</button>
+        </div>
+
+        <button type="submit">Sign In</button>
+
+    </form>
+
+    <p class="register-link">
+        Don't have an account?
+        <a href="register.html">Create Account</a>
+    </p>
+
+    <div class="footer">
+        SKILLBRIDGE · BUILD YOUR FUTURE
+    </div>
+
+</div>
+
+<script>
+const passwordInput = document.getElementById("password");
+const togglePassword = document.getElementById("togglePassword");
+
+togglePassword.addEventListener("click", function () {
+
+    if (passwordInput.type === "password") {
+        passwordInput.type = "text";
+        togglePassword.setAttribute("aria-label", "Hide password");
+        togglePassword.title = "Hide password";
+    } else {
+        passwordInput.type = "password";
+        togglePassword.setAttribute("aria-label", "Show password");
+        togglePassword.title = "Show password";
+    }
+
+    togglePassword.textContent = "👁";
+});
+</script>
+
+</body>
+</html>

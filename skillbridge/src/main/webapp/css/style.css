@@ -1,0 +1,246 @@
+
+/* =====================================
+   SKILLBRIDGE - MINIMAL LUXURY THEME
+   Black | Champagne Gold | Ivory
+===================================== */
+
+:root {
+    --bg-main: #0B0B0D;
+    --bg-card: #171719;
+    --bg-panel: #202023;
+
+    --gold: #D4AF75;
+    --gold-light: #E8CCA0;
+    --gold-dark: #A98550;
+
+    --text-main: #F5F1E8;
+    --text-muted: #A7A29A;
+
+    --border: #34302A;
+
+    --success: #83B99A;
+    --danger: #E58A8A;
+
+    --radius: 14px;
+    --transition: 0.3s ease;
+}
+
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--bg-main);
+    color: var(--text-main);
+    font-family: 'Segoe UI', Arial, sans-serif;
+    min-height: 100vh;
+    line-height: 1.6;
+}
+
+/* HEADINGS */
+
+h1, h2, h3, h4 {
+    color: var(--text-main);
+    font-weight: 600;
+    letter-spacing: -0.4px;
+}
+
+p {
+    color: var(--text-muted);
+}
+
+/* LINKS */
+
+a {
+    color: var(--gold);
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+a:hover {
+    color: var(--gold-light);
+}
+
+/* HEADER */
+
+.header {
+    background: #111113;
+    border-bottom: 1px solid var(--border);
+    padding: 20px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    color: var(--gold);
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* MAIN CONTAINER */
+
+.container {
+    max-width: 1200px;
+    width: 90%;
+    margin: 40px auto;
+}
+
+/* CARDS */
+
+.card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 28px;
+    transition: var(--transition);
+}
+
+.card:hover {
+    border-color: var(--gold-dark);
+    transform: translateY(-3px);
+}
+
+/* BUTTONS */
+
+.btn {
+    display: inline-block;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition);
+    border: none;
+}
+
+.btn-primary {
+    background: var(--gold);
+    color: #17130D;
+}
+
+.btn-primary:hover {
+    background: var(--gold-light);
+    color: #17130D;
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background: transparent;
+    border: 1px solid var(--gold-dark);
+    color: var(--gold);
+}
+
+.btn-secondary:hover {
+    background: #292318;
+}
+
+/* FORM ELEMENTS */
+
+input, select, textarea {
+    width: 100%;
+    background: #111113;
+    color: var(--text-main);
+    border: 1px solid var(--border);
+    padding: 13px 15px;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: var(--gold);
+    box-shadow: 0 0 0 2px #D4AF7520;
+}
+
+/* LABELS */
+
+label {
+    color: var(--text-muted);
+    font-size: 13px;
+    font-weight: 500;
+}
+
+/* GOLD HIGHLIGHT */
+
+.highlight {
+    color: var(--gold);
+}
+
+.section-label {
+    color: var(--gold);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* SKILL BADGES */
+
+.skill-badge {
+    display: inline-block;
+    background: #292318;
+    color: var(--gold-light);
+    border: 1px solid #57452C;
+    border-radius: 7px;
+    padding: 9px 14px;
+    font-size: 13px;
+    margin: 5px;
+}
+
+/* DIVIDERS */
+
+hr {
+    border: none;
+    border-top: 1px solid var(--border);
+    margin: 22px 0;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    color: var(--text-muted);
+    padding: 28px;
+    font-size: 12px;
+    border-top: 1px solid var(--border);
+    margin-top: 45px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .container {
+        width: 92%;
+        margin: 25px auto;
+    }
+
+    .header {
+        padding: 17px 5%;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    .logo {
+        font-size: 21px;
+    }
+
+    .btn {
+        padding: 11px 17px;
+    }
+}
