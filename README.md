@@ -131,37 +131,30 @@ GitHub: [monicabyte](https://github.com/monicabyte)
 ## Application Screenshots
 
 ### Login Page
-![Login Page](screenshots/login-page.png)
+![Login Page](login-page.png)
 
 ### Registration Page
-![Registration Page](screens/register-page.png)
+![Registration Page](register-page.png)
 
 ### Dashboard
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](dashboard.png)
+![Dashboard Overview](dashboard-1.png)
 
 ### Career Guidance
-![Career Guidance](screenshots/career-guidance.png)
-
-![Career Guidance Details](screenshots/career-guidance-1.png)
+![Career Guidance](career-guidance.png)
+![Career Guidance Details](career-guidance-1.png)
 
 ### Skill Development
-![Skill Development](screenshots/skill-development.png)
+![Skill Development](skill-development.png)
 
 ### Available Skills
-![Available Skills 1](screenshots/available-skills-1.png)
-
-![Available Skills 2](screenshots/available-skills-2.png)
-
-![Available Skills 3](screenshots/available-skills-3.png)
-
-![Available Skills 4](screenshots/available-skills-4.png)
+![Available Skills 1](available-skills-1.png)
+![Available Skills 2](available-skills-2.png)
+![Available Skills 3](available-skills-3.png)
+![Available Skills 4](available-skills-4.png)
 
 ### Learning Roadmap
-![Learning Roadmap](screenshots/learning-roadmap.png)
+![Learning Roadmap](learning-roadmap.png)
 
 ### Assessment History
-![Assessment History](screenshots/assessment-history.png)
-
-### Dashboard Overview
-![Dashboard Overview](screenshots/dashboard-1.png)
-
+![Assessment History](assessment-history.png)
